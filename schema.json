@@ -1,0 +1,30 @@
+{
+  "Document": {
+    "doc_id": "string",
+    "title": "string|null",
+    "authors": ["string"],
+    "doi": "string|null",
+    "year": "int|null",
+    "pdf_path": "string",
+    "status": "string",
+    "created_at": "string"
+  },
+  "Chunk": {
+    "chunk_id": "string",
+    "doc_id": "string",
+    "page": "int",
+    "bbox": [ "float" ],
+    "text": "string",
+    "language": "string",
+    "embedding_index": "int"
+  },
+  "ExtractionResult": {
+    "doc_id": "string",
+    "tl_dr": "string|null",
+    "short_summary": "string|null",
+    "methods": [{"name":"string","description":"string","evidence":[{"chunk_id":"string","page":0,"snippet":"string","score":0.0}]}],
+    "key_results": [{"metric":"string","value":"string","evidence":[...]}],
+    "claims": [{"text":"string","evidence":[...]}],
+    "status": "string"
+  }
+}
